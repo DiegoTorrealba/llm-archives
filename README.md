@@ -1,5 +1,15 @@
 # llm-archives
 
+### Submission
+
+Looking at the articles and comparing it with the `extracted_entities.json`, it definitely did a thorough job much quicker than I would have. Given some of the number of places or organizations that were in these stories, I definitely think I would've missed a few or maybe would have described a law or program not as succinctly. I think it did a good job, however, because of how structured the initial prompt is, as well as forcing the output of the model to fit a certain JSON schema. As we said in class, I think the prompt and using an API significantly limits (but doesn't entirely remove) the probabilism in its outputs, as it tells exactly how the model should format its answers and gives examples of what it should be looking for. 
+
+However, I don't think this process is perfect, and I suspect that its quality begins to deteriorate the longer the articles or bodies of text become. Similarly, the results I got from `entity_extraction.py` and `story.py` differed in how concise the entities were, again showing the importance of constricting the model's outputs in the prompt or in the API call. My way around the large stories problem would be to break large PDFs or bodies of text into half, get the entity extractions for the separate parts and combine them and eliminate duplicates to get the list for the entire body of text. 
+
+What happened in class today though showed the importance of being able to realize that someone went wrong. Professor Willis was able to see immediately that the scraper wasn't working properly because of how badly the entity extraction went; but the likelihood of someone else who never read these articles or even looked at the code would know that something went wrong is very low. This context doesn't necessarily have to come from having a technical background, but even just having some domain knowledge about what you're trying to extract entities from comes a long way in one's ability to evaluate the results. 
+
+If the Capital Gazette had a full list of entities extracted from all its articles, other than creating a very powerful search that would allow someone to search for an individual person or role and see all of the actually related articles. Another thing Capital Gazette could do is do a project that analyzes the frequencies of these entities to determine who and what gets mentioned most often in coverage while also learning what is not being mentioned nearly enough. 
+
 ### Instructions
 
 Click the "Use this template" button for this repository and choose "Create a new repository". You can give it the same name (llm-archives).
